@@ -1,64 +1,40 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
-export default function Services() {
-  const revealUp = {
-    hidden: { opacity: 0, y: 50 },
-    visible: { opacity: 1, y: 0, transition: { duration: 1, ease: [0.19, 1, 0.22, 1] } }
-  };
-
+export default function Contact() {
   return (
-    <section id="services" className="relative py-48 px-4 md:px-12 lg:px-20 max-w-[1700px] mx-auto border-t border-black">
-      
-      {/* Dynamic Header Row */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 mb-32">
-        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={revealUp} className="lg:col-span-6">
-          <span className="text-[10px] font-mono text-neutral-400 uppercase tracking-[0.4em] font-bold block mb-2">// CAPABILITIES</span>
-          <h2 className="text-4xl md:text-5xl font-black tracking-tighter uppercase text-black">CORE CORE PARAMETERS</h2>
-        </motion.div>
-      </div>
-
-      {/* High Fashion Layout Grid: Separated only by raw thin lines */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-0 border-t border-b border-black">
+    // Tightened py-24 to remove "dead space"
+    <section id="contact" className="relative py-24 px-6 md:px-24 bg-white border-b border-black">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 border-l border-r border-black">
         
-        {/* Column 01 */}
+        {/* Editorial Text Action Call */}
         <motion.div 
-          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={revealUp}
-          className="py-16 lg:pr-12 border-b lg:border-b-0 lg:border-r border-black flex flex-col justify-between min-h-[400px]"
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 1.2, ease: [0.19, 1, 0.22, 1] }}
+          className="lg:col-span-7 p-12 md:p-24 border-b lg:border-b-0 lg:border-r border-black space-y-12"
         >
-          <div>
-            <span className="text-[10px] font-mono text-neutral-400 font-bold block mb-12">01 // VISUAL INTEGRITY</span>
-            <h3 className="text-2xl font-black uppercase tracking-tighter text-black mb-6">Web Architecture</h3>
-            <p className="text-sm text-neutral-500 font-serif italic leading-relaxed max-w-xs">Clean, ultra-minimal frontends engineered natively with no execution layouts faults.</p>
-          </div>
-          <span className="text-[10px] font-mono tracking-widest text-neutral-300 uppercase font-bold mt-12">[ FIXED CONFIG ]</span>
+          <span className="text-[10px] font-mono text-neutral-400 uppercase tracking-[0.4em] font-bold block">// CONTACT INTAKE</span>
+          <h2 className="text-5xl sm:text-7xl xl:text-8xl font-black tracking-tighter uppercase leading-[0.85] text-black">
+            LET'S SHAPE <br />THE STRUCTURE.
+          </h2>
+          <p className="text-lg text-neutral-600 font-serif italic max-w-md leading-relaxed">
+            Ready to transition your interface metrics to premium parameters? Let's connect.
+          </p>
+          <button className="border-b-2 border-black pb-2 text-[10px] font-mono tracking-widest uppercase font-bold hover:text-neutral-400 hover:border-neutral-400 transition-all duration-300">
+            ESTABLISH CONNECTION INTAKE →
+          </button>
         </motion.div>
 
-        {/* Column 02 */}
-        <motion.div 
-          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={revealUp}
-          className="py-16 lg:px-12 border-b lg:border-b-0 lg:border-r border-black flex flex-col justify-between min-h-[400px]"
-        >
-          <div>
-            <span className="text-[10px] font-mono text-neutral-400 font-bold block mb-12">02 // PERFORMANCE</span>
-            <h3 className="text-2xl font-black uppercase tracking-tighter text-black mb-6">Funnels</h3>
-            <p className="text-sm text-neutral-500 font-serif italic leading-relaxed max-w-xs">High-conversion applications calibrated to optimize brand scale metrics seamlessly.</p>
-          </div>
-          <span className="text-[10px] font-mono tracking-widest text-neutral-300 uppercase font-bold mt-12">[ ZERO TOLERANCE ]</span>
-        </motion.div>
-
-        {/* Column 03 */}
-        <motion.div 
-          initial="hidden" whileInView="visible" viewport={{ once: true }} variants={revealUp}
-          className="py-16 lg:pl-12 flex flex-col justify-between min-h-[400px]"
-        >
-          <div>
-            <span className="text-[10px] font-mono text-neutral-400 font-bold block mb-12">03 // FLOW INFRASTRUCTURE</span>
-            <h3 className="text-2xl font-black uppercase tracking-tighter text-black mb-6">Backend Integrity</h3>
-            <p className="text-sm text-neutral-500 font-serif italic leading-relaxed max-w-xs">Highly scalable backends engineered directly for zero-crash parameters.</p>
-          </div>
-          <span className="text-[10px] font-mono tracking-widest text-neutral-300 uppercase font-bold mt-12">[ SCALABLE ASSET ]</span>
-        </motion.div>
+        {/* Abstract Architectural Balance Frame */}
+        <div className="lg:col-span-5 w-full aspect-[4/3] lg:aspect-auto overflow-hidden">
+          <img 
+            src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80" 
+            alt="Architecture" 
+            className="w-full h-full object-cover grayscale contrast-125 brightness-90"
+          />
+        </div>
 
       </div>
     </section>
